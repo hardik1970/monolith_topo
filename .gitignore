@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# Large local data / trained artifacts (keep README + fixtures)
+data/corpus/
+data/ud/
+artifacts/**/*.json
+artifacts/**/*.bin
+artifacts/**/*.model
+!artifacts/README.md
+!data/fixtures/**
+*.zip
+*.tar.gz
