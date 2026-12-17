@@ -1,0 +1,4 @@
+languages: [en, hi, mr, ta, te, kn]
+score_mode: hybrid  # hybrid | entropy_len
+vocab_size: 10176
+unicode_form: NFC
